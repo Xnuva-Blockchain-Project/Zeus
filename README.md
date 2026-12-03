@@ -1,6 +1,12 @@
 Zeus
 =====================================
 
+## Legacy source freeze — 3 December 2026
+
+**Active development has moved to [Sestovi](https://github.com/Xnuva-Blockchain-Project/Sestovi/tree/development/profundus).** This repository is retained as the historical source and release record for Zeus (ZUS) and is designated for read-only archival. The verified pre-freeze source checkpoint is [`59b87446f9f4c0baec88f9b7faa2c7412285992c`](https://github.com/Xnuva-Blockchain-Project/Zeus/commit/59b87446f9f4c0baec88f9b7faa2c7412285992c); its ancestry is preserved in the successor development branch.
+
+This is a source-repository transition only, not a network shutdown, consensus activation, token swap or production release. Existing nodes, wallets, balances, mining and staking continue under the current network rules. The successor must independently pass Golden Standard qualification before production activation. Historical instructions below describe the legacy software; current development belongs in the successor repository.
+
 ## Roman heritage rebrand — 25 November 2026
 
 **Sestovi (SEZQ)** is the selected future public identity of Zeus (ZUS), inspired by the Roman Sestertius denomination. It supersedes the earlier ZeusX (ZUSX) branding proposal. The current network and released software retain their existing identifiers until a separately announced, qualified transition. Genesis, chain history, balances, keys and consensus are unchanged by this announcement. No swap, payment or new wallet is required. Formal trademark/domain clearance and independent AI association checks remain pending; naming selection is not a guarantee of uniqueness or financial value. See the [official identity register](https://europazeus.org/project-identity.html).
@@ -35,13 +41,13 @@ What is Zeus?
 Zeus is the name of open source software which enables the use of this currency. It takes Zeus to the next level by building upon
 Bitcoin Core 0.13.2 with some patches from newer Bitcoin Core versions to offer performance enhancements, wider compatibility with third party services and a more advanced base.
 
-The maintained Zeus source is published at https://github.com/Xnuva-Blockchain-Project/Zeus.
+The historical Zeus source is preserved at https://github.com/Xnuva-Blockchain-Project/Zeus.
 Official binary releases will be published only after qualification and tagging.
 
 Official project locations
 --------------------------
 
-The canonical maintained Zeus source repository is:
+The canonical historical Zeus source repository is:
 
 https://github.com/Xnuva-Blockchain-Project/Zeus
 
@@ -97,7 +103,7 @@ information or see https://opensource.org/licenses/MIT.
 Development Process
 -------------------
 
-The `main` branch contains the maintained Zeus source. Changes intended for release
+The `main` branch preserves the legacy Zeus source. Changes intended for release
 are qualified against the published source before an official tag is created.
 [Tags](https://github.com/Xnuva-Blockchain-Project/Zeus/tags) identify specific
 maintained releases.
