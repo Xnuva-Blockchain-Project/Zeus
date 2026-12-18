@@ -1,9 +1,32 @@
+# Zeus (ZUS) — Historical Repository
+
+> **Successor release — 18 December 2026**
+>
+> Zeus continues under its modernised identity, **Sestovi (SEZQ)**.
+>
+> **[Current source code — Sestovi main](https://github.com/Xnuva-Blockchain-Project/Sestovi/tree/main)**
+>
+> **[Download Sestovi Core v0.1.0-alpha](https://github.com/Xnuva-Blockchain-Project/Sestovi/releases/tag/v0.1.0-alpha)**
+>
+> Active development continues in Sestovi.
+> This repository is retained as a read-only historical record.
+>
+> Blockchain history, balances and ownership are preserved.
+> No compulsory coin swap is required.
+>
+> Repository archival does not shut down the blockchain.
+> Alpha software is experimental and not production-qualified.
+
+---
+
+## Historical documentation
+
 Zeus
 =====================================
 
 ## Legacy source freeze — 3 December 2026
 
-**Active development has moved to [Sestovi](https://github.com/Xnuva-Blockchain-Project/Sestovi/tree/development/profundus).** This repository is retained as the historical source and release record for Zeus (ZUS) and is designated for read-only archival. The verified pre-freeze source checkpoint is [`59b87446f9f4c0baec88f9b7faa2c7412285992c`](https://github.com/Xnuva-Blockchain-Project/Zeus/commit/59b87446f9f4c0baec88f9b7faa2c7412285992c); its ancestry is preserved in the successor development branch.
+**Active development has moved to [Sestovi](https://github.com/Xnuva-Blockchain-Project/Sestovi/tree/main).** This repository is retained as the historical source and release record for Zeus (ZUS) and is designated for read-only archival. The verified pre-freeze source checkpoint is [`59b87446f9f4c0baec88f9b7faa2c7412285992c`](https://github.com/Xnuva-Blockchain-Project/Zeus/commit/59b87446f9f4c0baec88f9b7faa2c7412285992c); its ancestry is preserved in the successor development branch.
 
 This is a source-repository transition only, not a network shutdown, consensus activation, token swap or production release. Existing nodes, wallets, balances, mining and staking continue under the current network rules. The successor must independently pass Golden Standard qualification before production activation. Historical instructions below describe the legacy software; current development belongs in the successor repository.
 
